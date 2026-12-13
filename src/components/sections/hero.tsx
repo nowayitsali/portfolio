@@ -7,6 +7,7 @@ import { motion } from "motion/react";
 import { profile, socials, stats } from "@/lib/data";
 import { Button } from "@/components/ui/button";
 import { Portrait } from "@/components/portrait";
+import { Squircle } from "@/components/squircle";
 
 const container = {
   hidden: {},
@@ -44,16 +45,21 @@ export function Hero() {
             <motion.div
               variants={item}
               data-reveal
-              className="relative mb-8 aspect-[3/2] w-full overflow-hidden rounded-2xl border border-border sm:aspect-[5/2] lg:hidden"
+              className="mb-8 lg:hidden"
             >
-              <Image
-                src={profile.photoUrl}
-                alt={`Photo of ${profile.name}`}
-                fill
-                sizes="(min-width: 1024px) 1px, 100vw"
-                priority
-                className="object-cover object-[50%_14%] sm:object-[50%_9%]"
-              />
+              <Squircle
+                radius={56}
+                className="relative aspect-[3/2] w-full sm:aspect-[5/2]"
+              >
+                <Image
+                  src={profile.photoUrl}
+                  alt={`Photo of ${profile.name}`}
+                  fill
+                  sizes="(min-width: 1024px) 1px, 100vw"
+                  priority
+                  className="object-cover object-[50%_14%] sm:object-[50%_9%]"
+                />
+              </Squircle>
             </motion.div>
 
             <motion.p

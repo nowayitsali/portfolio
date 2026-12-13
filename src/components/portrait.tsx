@@ -5,17 +5,14 @@ import { useState } from "react";
 
 import { profile } from "@/lib/data";
 import { cn } from "@/lib/utils";
+import { Squircle } from "@/components/squircle";
 
 export function Portrait({ className }: { className?: string }) {
   const [errored, setErrored] = useState(false);
 
   return (
     <div className={cn("relative w-full max-w-[320px]", className)}>
-      <div
-        aria-hidden
-        className="absolute -bottom-3 -right-3 -z-10 h-full w-full rounded-2xl border border-primary/30 bg-primary/5"
-      />
-      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-border bg-card">
+      <Squircle radius={72} className="relative aspect-[4/5] w-full bg-card">
         {errored ? (
           <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-primary/15 to-card">
             <span className="font-mono text-5xl font-bold text-primary">
@@ -33,7 +30,7 @@ export function Portrait({ className }: { className?: string }) {
             className="object-cover object-top"
           />
         )}
-      </div>
+      </Squircle>
     </div>
   );
 }
