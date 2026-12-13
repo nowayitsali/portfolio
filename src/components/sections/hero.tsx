@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowDown, ArrowRight, FileDown, MapPin } from "lucide-react";
+import Image from "next/image";
 import { motion } from "motion/react";
 
 import { profile, socials, stats } from "@/lib/data";
@@ -36,11 +37,23 @@ export function Hero() {
           variants={container}
           initial="hidden"
           animate="visible"
-          className="grid items-center gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(280px,0.65fr)]"
+          className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(280px,0.65fr)]"
         >
           <div className="max-w-3xl">
-            <motion.div variants={item}
-              data-reveal>
+            <motion.div
+              variants={item}
+              data-reveal
+              className="flex items-center gap-4"
+            >
+              {/* Phones and tablets: small round avatar beside the badge */}
+              <Image
+                src={profile.avatarUrl}
+                alt={`Photo of ${profile.name}`}
+                width={64}
+                height={64}
+                priority
+                className="size-16 shrink-0 rounded-full border-2 border-border object-cover lg:hidden"
+              />
               <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-3 py-1 text-xs font-medium text-muted-foreground backdrop-blur">
                 <span className="relative flex size-2">
                   <span className="absolute inline-flex size-full animate-ping rounded-full bg-primary opacity-75" />
@@ -153,7 +166,7 @@ export function Hero() {
           <motion.div
             variants={item}
               data-reveal
-            className="order-first mx-auto w-full max-w-[9rem] sm:max-w-[18rem] lg:order-none lg:mx-0 lg:max-w-[20rem] lg:justify-self-end"
+            className="hidden w-full max-w-[20rem] justify-self-end lg:block"
           >
             <Portrait />
           </motion.div>
