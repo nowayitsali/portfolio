@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDown, ArrowRight, FileDown, MapPin } from "lucide-react";
+import { ArrowDown, ArrowRight, FileDown } from "lucide-react";
 import Image from "next/image";
 import { motion } from "motion/react";
 
@@ -40,31 +40,28 @@ export function Hero() {
           className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(280px,0.65fr)]"
         >
           <div className="max-w-3xl">
+            {/* Phones and tablets: wide photo banner above the name */}
             <motion.div
               variants={item}
               data-reveal
-              className="flex items-center gap-4"
+              className="relative mb-8 aspect-[3/2] w-full overflow-hidden rounded-2xl border border-border sm:aspect-[5/2] lg:hidden"
             >
-              {/* Phones and tablets: small round avatar beside the badge */}
               <Image
-                src={profile.avatarUrl}
+                src={profile.photoUrl}
                 alt={`Photo of ${profile.name}`}
-                width={64}
-                height={64}
+                fill
+                sizes="(min-width: 1024px) 1px, 100vw"
                 priority
-                className="size-16 shrink-0 rounded-full border-2 border-border object-cover lg:hidden"
+                className="object-cover object-[50%_14%] sm:object-[50%_9%]"
               />
-              <p className="text-sm font-medium text-muted-foreground">
-                {profile.availability}
-              </p>
             </motion.div>
 
             <motion.p
               variants={item}
               data-reveal
-              className="mt-6 font-mono text-sm text-primary"
+              className="font-mono text-sm text-primary"
             >
-              Hi, my name is
+              {profile.availability}
             </motion.p>
 
             <motion.h1
@@ -91,15 +88,6 @@ export function Hero() {
             >
               {profile.summary}
             </motion.p>
-
-            <motion.div
-              variants={item}
-              data-reveal
-              className="mt-6 flex items-center gap-2 text-sm text-muted-foreground"
-            >
-              <MapPin className="size-4 text-primary" />
-              {profile.location}
-            </motion.div>
 
             <motion.div
               variants={item}
