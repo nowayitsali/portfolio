@@ -24,11 +24,11 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-dvh items-center overflow-hidden pt-16"
+      className="relative flex items-center overflow-hidden pb-12 pt-24 lg:min-h-dvh lg:pb-0 lg:pt-16"
     >
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-grid opacity-60" />
-        <div className="absolute left-1/2 top-0 -z-10 h-[34rem] w-[34rem] -translate-x-1/2 rounded-full bg-primary/15 blur-[120px]" />
+        <div className="absolute inset-x-0 top-0 -z-10 h-[40rem] bg-[radial-gradient(ellipse_50%_50%_at_50%_0%,color-mix(in_oklch,var(--primary)_16%,transparent),transparent)]" />
       </div>
 
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -36,10 +36,11 @@ export function Hero() {
           variants={container}
           initial="hidden"
           animate="visible"
-          className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(280px,0.65fr)]"
+          className="grid items-center gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(280px,0.65fr)]"
         >
           <div className="max-w-3xl">
-            <motion.div variants={item}>
+            <motion.div variants={item}
+              data-reveal>
               <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-3 py-1 text-xs font-medium text-muted-foreground backdrop-blur">
                 <span className="relative flex size-2">
                   <span className="absolute inline-flex size-full animate-ping rounded-full bg-primary opacity-75" />
@@ -51,6 +52,7 @@ export function Hero() {
 
             <motion.p
               variants={item}
+              data-reveal
               className="mt-6 font-mono text-sm text-primary"
             >
               Hi, my name is
@@ -58,6 +60,7 @@ export function Hero() {
 
             <motion.h1
               variants={item}
+              data-reveal
               className="mt-2 text-4xl font-bold tracking-tight text-balance sm:text-6xl lg:text-7xl"
             >
               {profile.name}.
@@ -65,6 +68,7 @@ export function Hero() {
 
             <motion.h2
               variants={item}
+              data-reveal
               className="mt-3 text-2xl font-semibold tracking-tight text-muted-foreground text-balance sm:text-4xl"
             >
               I build <span className="text-foreground">full-stack</span> &{" "}
@@ -73,6 +77,7 @@ export function Hero() {
 
             <motion.p
               variants={item}
+              data-reveal
               className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg"
             >
               {profile.summary}
@@ -80,6 +85,7 @@ export function Hero() {
 
             <motion.div
               variants={item}
+              data-reveal
               className="mt-6 flex items-center gap-2 text-sm text-muted-foreground"
             >
               <MapPin className="size-4 text-primary" />
@@ -88,6 +94,7 @@ export function Hero() {
 
             <motion.div
               variants={item}
+              data-reveal
               className="mt-8 flex flex-wrap items-center gap-3"
             >
               <Button asChild size="lg">
@@ -108,7 +115,8 @@ export function Hero() {
               </Button>
             </motion.div>
 
-            <motion.div variants={item} className="mt-8 flex items-center gap-1">
+            <motion.div variants={item}
+              data-reveal className="mt-8 flex items-center gap-1">
               {socials.map((s) => (
                 <Button
                   key={s.label}
@@ -126,6 +134,7 @@ export function Hero() {
 
             <motion.dl
               variants={item}
+              data-reveal
               className="mt-12 grid max-w-md grid-cols-3 gap-6 border-t border-border pt-6"
             >
               {stats.map((stat) => (
@@ -143,7 +152,8 @@ export function Hero() {
 
           <motion.div
             variants={item}
-            className="mx-auto w-full max-w-[18rem] sm:max-w-[20rem] lg:mx-0 lg:justify-self-end"
+              data-reveal
+            className="order-first mx-auto w-full max-w-[13rem] sm:max-w-[18rem] lg:order-none lg:mx-0 lg:max-w-[20rem] lg:justify-self-end"
           >
             <Portrait />
           </motion.div>

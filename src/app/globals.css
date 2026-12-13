@@ -160,3 +160,12 @@
 .text-balance {
   text-wrap: balance;
 }
+
+/* Phones and reduced motion: show content immediately instead of
+   fading it in on scroll, which is janky on mobile Safari. */
+@media (max-width: 767px), (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

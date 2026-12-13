@@ -25,6 +25,7 @@ export function Reveal({ children, className, delay = 0, as = "div" }: RevealPro
       viewport={{ once: true, margin: "0px 0px -80px 0px" }}
       transition={{ duration: 0.5, delay, ease: [0.22, 1, 0.36, 1] }}
       variants={variants}
+      data-reveal
     >
       {children}
     </MotionTag>
@@ -67,6 +68,7 @@ export function RevealItem({
     <MotionTag
       className={className}
       variants={variants}
+      data-reveal
       transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}

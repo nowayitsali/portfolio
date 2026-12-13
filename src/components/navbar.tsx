@@ -60,7 +60,7 @@ export function Navbar() {
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-colors duration-300 will-change-transform",
         scrolled
-          ? "border-b border-border bg-background/80 backdrop-blur-md"
+          ? "border-b border-border bg-background/95 md:bg-background/80 md:backdrop-blur-md"
           : "border-b border-transparent",
       )}
     >
@@ -113,7 +113,7 @@ export function Navbar() {
 
       <div
         className={cn(
-          "overflow-hidden border-t border-border bg-background/95 backdrop-blur-md transition-[max-height] duration-300 md:hidden",
+          "overflow-hidden border-t border-border bg-background transition-[max-height] duration-300 md:hidden",
           open ? "max-h-96" : "max-h-0 border-t-transparent",
         )}
       >
