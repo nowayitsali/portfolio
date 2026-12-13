@@ -54,13 +54,9 @@ export function Hero() {
                 priority
                 className="size-16 shrink-0 rounded-full border-2 border-border object-cover lg:hidden"
               />
-              <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-3 py-1 text-xs font-medium text-muted-foreground backdrop-blur">
-                <span className="relative flex size-2">
-                  <span className="absolute inline-flex size-full animate-ping rounded-full bg-primary opacity-75" />
-                  <span className="relative inline-flex size-2 rounded-full bg-primary" />
-                </span>
+              <p className="text-sm font-medium text-muted-foreground">
                 {profile.availability}
-              </span>
+              </p>
             </motion.div>
 
             <motion.p
