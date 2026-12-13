@@ -80,6 +80,7 @@ export const experiences: Experience[] = [
       "Built full-stack features for an internal portfolio management app, now used by the private credit team in place of manual Excel workflows. Reported directly to the CEO.",
       "Migrated the frontend to React and TypeScript, worked across Python and Node.js backends on PostgreSQL and Azure SQL, and set up CI/CD for deployments on Azure.",
       "Turned the firm's Excel financial models into code, including cash-flow projections, warrant valuations and accretion schedules, and checked every result against the original spreadsheets.",
+      "Worked with analysts and leadership to gather requirements and ship features in short iterations, and was invited back for a second term.",
     ],
     stack: ["React", "TypeScript", "Python", "Node.js", "PostgreSQL", "Azure SQL", "Azure", "CI/CD"],
   },
