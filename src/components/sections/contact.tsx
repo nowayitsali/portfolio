@@ -21,7 +21,7 @@ export function Contact() {
           connect, I&apos;ll do my best to reply.
         </p>
 
-        <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <div className="mt-8 flex items-center justify-center gap-3">
           <Button asChild size="lg">
             <a href={`mailto:${profile.email}`}>Say hello</a>
           </Button>
@@ -36,7 +36,7 @@ export function Contact() {
           </Button>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-3 sm:gap-x-6">
           {socials.map((s) => (
             <a
               key={s.label}
@@ -46,8 +46,16 @@ export function Contact() {
               className="group inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
             >
               <s.icon className="size-4" />
-              {s.handle}
-              <ArrowUpRight className="size-3.5 opacity-0 transition-opacity group-hover:opacity-100" />
+              {/* Phones: short labels (email stays visible) so all three fit on one line */}
+              {s.label === "Email" ? (
+                s.handle
+              ) : (
+                <>
+                  <span className="sm:hidden">{s.label}</span>
+                  <span className="hidden sm:inline">{s.handle}</span>
+                </>
+              )}
+              <ArrowUpRight className="hidden size-3.5 opacity-0 transition-opacity group-hover:opacity-100 sm:block" />
             </a>
           ))}
         </div>
