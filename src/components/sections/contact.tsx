@@ -16,7 +16,7 @@ export function Contact() {
           Let&apos;s build something together
         </h2>
         <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
-          I&apos;m actively looking for a Summer 2026 co-op or internship. My
+          I&apos;m actively looking for a Summer 2027 co-op or internship. My
           inbox is always open. Whether you have a role in mind or just want to
           connect, I&apos;ll do my best to reply.
         </p>

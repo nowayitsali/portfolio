@@ -21,7 +21,7 @@ export const profile = {
     "Computer Science (Honours) student at York University with hands-on experience in full-stack development, cloud infrastructure, and AI-integrated applications. I deploy containerised services in enterprise Azure environments and ship production-ready web apps end-to-end.",
   about: [
     "I'm a Computer Science student at York University who likes turning messy problems into shipped software, mostly full-stack web apps and the cloud infrastructure behind them.",
-    "Right now I'm an AI Automation Analyst co-op at PaceZero in downtown Toronto. Before that, I deployed Docker services on Azure as an infrastructure intern. Outside work I build my own products and compete in hackathons.",
+    "Most recently I finished a co-op at PaceZero Capital Partners in Toronto, building a full-stack app for their private credit team. Before that, I deployed Docker services on Azure as an infrastructure intern. Outside work I build my own products and compete in hackathons.",
   ],
 };
 
@@ -75,13 +75,13 @@ export const experiences: Experience[] = [
     company: "PaceZero Capital Partners",
     role: "AI Automation Analyst (Co-op)",
     location: "Toronto, Canada · On-site",
-    period: "Sep 2026 - Present",
+    period: "Sep 2026 - Dec 2026",
     highlights: [
-      "Building a full-stack portfolio management system for the private credit team, reporting directly to the CEO, that replaces manual Excel workflows for tracking deals and analysing financials.",
-      "Moved the frontend to React, improved the database infrastructure on Azure, and set up CI/CD so the app can be maintained and shipped reliably.",
-      "Implemented cash-flow projections (including revolving credit facilities and borrower defaults), warrant valuations, accretion schedules, and relative value analysis, validating results against the firm's source-of-truth Excel models.",
+      "Built full-stack features for an internal portfolio management app, now used by the private credit team in place of manual Excel workflows. Reported directly to the CEO.",
+      "Migrated the frontend to React and TypeScript, worked across Python and Node.js backends on PostgreSQL and Azure SQL, and set up CI/CD for deployments on Azure.",
+      "Turned the firm's Excel financial models into code, including cash-flow projections, warrant valuations and accretion schedules, and checked every result against the original spreadsheets.",
     ],
-    stack: ["React", "Azure", "CI/CD", "Excel"],
+    stack: ["React", "TypeScript", "Python", "Node.js", "PostgreSQL", "Azure SQL", "Azure", "CI/CD"],
   },
   {
     company: "United Technology Holdings",
