@@ -24,7 +24,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative flex items-center overflow-hidden pb-12 pt-24 lg:min-h-dvh lg:pb-0 lg:pt-16"
+      className="relative flex items-center overflow-hidden pb-12 pt-20 sm:pt-24 lg:min-h-dvh lg:pb-0 lg:pt-16"
     >
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-grid opacity-60" />
@@ -36,7 +36,7 @@ export function Hero() {
           variants={container}
           initial="hidden"
           animate="visible"
-          className="grid items-center gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(280px,0.65fr)]"
+          className="grid items-center gap-6 sm:gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(280px,0.65fr)]"
         >
           <div className="max-w-3xl">
             <motion.div variants={item}
@@ -153,7 +153,7 @@ export function Hero() {
           <motion.div
             variants={item}
               data-reveal
-            className="order-first mx-auto w-full max-w-[13rem] sm:max-w-[18rem] lg:order-none lg:mx-0 lg:max-w-[20rem] lg:justify-self-end"
+            className="order-first mx-auto w-full max-w-[9rem] sm:max-w-[18rem] lg:order-none lg:mx-0 lg:max-w-[20rem] lg:justify-self-end"
           >
             <Portrait />
           </motion.div>
