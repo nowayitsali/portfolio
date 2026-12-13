@@ -59,9 +59,9 @@ export function Navbar() {
       transition={{ type: "spring", stiffness: 280, damping: 30, mass: 0.8 }}
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-colors duration-300 will-change-transform",
-        scrolled
-          ? "border-b border-border bg-background/95 md:bg-background/80 md:backdrop-blur-md"
-          : "border-b border-transparent",
+        // Phones: always a solid bar so the hero grid doesn't show through.
+        "border-b border-border bg-background md:border-transparent md:bg-transparent",
+        scrolled && "md:border-border md:bg-background/80 md:backdrop-blur-md",
       )}
     >
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
